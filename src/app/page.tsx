@@ -4,7 +4,7 @@ import React, { useEffect, useMemo, useRef, useState } from "react";
 // Dentalflow MVP landing page — Next.js + Tailwind (no shadcn/ui).
 // Fastest setup: connect FORM_ENDPOINT to Formspree.
 
-const FORM_ENDPOINT = "https://formspree.io/f/xjggvjrj"; // <-- replace
+const FORM_ENDPOINT = "/api/lead"; // <-- replace
 
 const copy = {
   en: {
